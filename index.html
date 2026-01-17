@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jannatul Maowa Mim - Professional Resume</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+
+<script>
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          primary: "#445566",
+          "background-light": "#f8f9fa",
+          "background-dark": "#121212",
+          "sidebar-light": "#dce4e9",
+          "sidebar-dark": "#1e293b",
+          "header-light": "#dce4e9",
+          "header-dark": "#334155",
+        },
+        fontFamily: {
+          body: ["Montserrat", "sans-serif"],
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  body { font-family: 'Montserrat', sans-serif; }
+  .resume-container { max-width: 900px; }
+  .sidebar-clip { border-top-right-radius: 100px; }
+</style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-700 dark:text-slate-300 min-h-screen py-10 transition-colors duration-300">
+
+
+<div class="fixed top-5 right-5 z-50">
+  <button class="p-2 rounded-full bg-white dark:bg-slate-800 shadow-md hover:scale-110 transition"
+    onclick="document.documentElement.classList.toggle('dark')">
+    <span class="material-icons dark:text-yellow-400">brightness_4</span>
+  </button>
+</div>
+
+<div class="resume-container mx-auto bg-white dark:bg-slate-900 shadow-2xl overflow-hidden">
+
+
+<header class="flex items-center">
+  <div class="w-1/3 p-8 flex justify-center">
+    <div class="w-48 h-48 rounded-full border-8 border-white dark:border-slate-900 overflow-hidden shadow-lg">
+      <img src="https://i.imgur.com/7QZ6FzU.png" alt="Profile"
+        class="w-full h-full object-cover">
+    </div>
+  </div>
+
+  <div class="w-2/3 bg-header-light dark:bg-header-dark py-12 px-12 ml-[-50px] pl-[70px] rounded-l-[100px]">
+    <h1 class="text-4xl md:text-5xl font-bold tracking-widest text-primary dark:text-white uppercase">
+      Jannatul Maowa Mim
+    </h1>
+    <p class="text-xl mt-2 font-medium text-slate-600 dark:text-slate-300">
+      BSc in Computer Science & Engineering
+    </p>
+  </div>
+</header>
+
+<div class="flex flex-col md:flex-row">
+
+<aside class="md:w-1/3 bg-sidebar-light dark:bg-sidebar-dark sidebar-clip mt-[-40px] pt-16 px-8 pb-12">
+
+
+  <div class="space-y-4 mb-12">
+    <div class="flex items-center gap-3">
+      <span class="material-icons text-primary">phone</span>
+      <span class="text-sm">0160XXXXXXX</span>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="material-icons text-primary">alternate_email</span>
+      <span class="text-sm">maowahere@gmail.com</span>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="material-icons text-primary">location_on</span>
+      <span class="text-sm">Chattogram, Bangladesh</span>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="material-icons text-primary">code</span>
+      <a href="https://github.com/maowimim" target="_blank" class="text-sm underline">
+        github.com/maowimim
+      </a>
+    </div>
+  </div>
+
+  <section class="mb-12">
+    <h2 class="text-xl font-bold uppercase border-b-2 border-primary pb-2 mb-6">Education</h2>
+
+    <div class="space-y-6 text-sm">
+      <div>
+        <p class="font-bold text-slate-800 dark:text-slate-100">
+          BSc in Computer Science & Engineering
+        </p>
+        <p>Premier University</p>
+        <p class="italic">3rd Semester (Running)</p>
+      </div>
+
+      <div>
+        <p class="font-bold text-slate-800 dark:text-slate-100">HSC (Science)</p>
+        <p>Hazi Mohammad Mohsin College</p>
+        <p class="italic">2021–2022 | GPA: 5.00</p>
+      </div>
+
+      <div>
+        <p class="font-bold text-slate-800 dark:text-slate-100">SSC (Science)</p>
+        <p>Bakolia Government High School</p>
+        <p class="italic">2019–2020 | GPA: 5.00</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section>
+    <h2 class="text-xl font-bold uppercase border-b-2 border-primary pb-2 mb-6">Languages</h2>
+    <ul class="space-y-2 text-sm">
+      <li>Bangla – Native</li>
+      <li>English – Fluent</li>
+      <li>Urdu – Basic</li>
+    </ul>
+  </section>
+
+</aside>
+
+
+<main class="md:w-2/3 p-12 space-y-12">
+
+ 
+  <section>
+    <h2 class="text-xl font-bold uppercase border-b-2 border-slate-300 pb-2 mb-4">About Me</h2>
+    <p class="text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+      I am a Computer Science and Engineering student with a strong interest in
+      frontend development. I enjoy building responsive, user-friendly web
+      applications using modern technologies and continuously improving my
+      problem-solving skills.
+    </p>
+  </section>
+
+  <section>
+    <h2 class="text-xl font-bold uppercase border-b-2 border-slate-300 pb-2 mb-6">Skills</h2>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 text-sm">
+      <span class="bg-slate-100 dark:bg-slate-800 px-3 py-2 rounded">HTML</span>
+      <span class="bg-slate-100 dark:bg-slate-800 px-3 py-2 rounded">CSS</span>
+      <span class="bg-slate-100 dark:bg-slate-800 px-3 py-2 rounded">JavaScript</span>
+      <span class="bg-slate-100 dark:bg-slate-800 px-3 py-2 rounded">React</span>
+      <span class="bg-slate-100 dark:bg-slate-800 px-3 py-2 rounded">C</span>
+      <span class="bg-slate-100 dark:bg-slate-800 px-3 py-2 rounded">C++</span>
+      <span class="bg-slate-100 dark:bg-slate-800 px-3 py-2 rounded">MS Word</span>
+      <span class="bg-slate-100 dark:bg-slate-800 px-3 py-2 rounded">Excel</span>
+      <span class="bg-slate-100 dark:bg-slate-800 px-3 py-2 rounded">PowerPoint</span>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="text-xl font-bold uppercase border-b-2 border-slate-300 pb-2 mb-6">Projects</h2>
+    <ul class="list-disc ml-5 space-y-2 text-sm text-slate-600 dark:text-slate-400">
+      <li>Developed multiple responsive web projects using HTML, CSS, JavaScript, and React</li>
+      <li>Focused on clean UI, reusable components, and mobile-first design</li>
+      <li>All projects are available on GitHub</li>
+    </ul>
+  </section>
+
+</main>
+</div>
+
+
+<footer class="p-6 text-center text-xs text-slate-400 dark:text-slate-600">
+  © 2026 Jannatul Maowa Mim
+</footer>
+
+</div>
+</body>
+</html>
